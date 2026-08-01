@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Tuba Mubashar — Portfolio</title>
+<meta name="description" content="Portfolio of Tuba Mubashar — graphic designer, web developer and digital marketer." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<!-- ══════════════════════════════════════════════════
+     WATER / GEL FILTER
+     Applied only to decorative background layers so the
+     text on top always stays sharp and readable.
+     ══════════════════════════════════════════════════ -->
+<!-- gel shimmer + mouse ripples, painted over everything -->
+<canvas id="gelCanvas" aria-hidden="true"></canvas>
+
+
+<!-- ══════════════════════════════════════════════════
+     1 · DESKTOP
+     ══════════════════════════════════════════════════ -->
+<section id="desktop" class="page">
+
+  <div class="desk-wall" aria-hidden="true">
+    <span class="gelblob gb1"></span>
+    <span class="gelblob gb2"></span>
+    <span class="gelblob gb3"></span>
+  </div>
+
+  <!-- birds crossing the sky -->
+  <div class="birds" aria-hidden="true">
+    <span class="bird b1"></span><span class="bird b2"></span>
+    <span class="bird b3"></span><span class="bird b4"></span>
+    <span class="bird b5"></span>
+  </div>
+
+  <!-- cherry blossom, always falling -->
+  <div class="petals" id="petals" aria-hidden="true"></div>
+
+  <!-- desktop icons — double-click to travel -->
+  <div class="icons">
+    <button class="icon" data-go="#services">
+      <svg viewBox="0 0 16 16" class="ico"><rect x="1" y="3" width="14" height="9" fill="#B8E0F5" stroke="#7A4E8C"/><rect x="3" y="5" width="10" height="5" fill="#FFF1F8"/><rect x="5" y="12" width="6" height="2" fill="#D9A8E8" stroke="#7A4E8C"/></svg>
+      <span>My Computer</span>
+    </button>
+
+    <button class="icon" data-go="#level1">
+      <svg viewBox="0 0 16 16" class="ico"><rect x="2" y="2" width="12" height="12" fill="#FFD6EC" stroke="#7A4E8C"/><rect x="4" y="5" width="8" height="1" fill="#C77DBE"/><rect x="4" y="8" width="8" height="1" fill="#C77DBE"/><rect x="4" y="11" width="5" height="1" fill="#C77DBE"/></svg>
+      <span>My Documents</span>
+    </button>
+
+    <button class="icon" data-go="#level2">
+      <svg viewBox="0 0 16 16" class="ico"><circle cx="8" cy="8" r="6" fill="#BBDCF7" stroke="#7A4E8C"/><ellipse cx="8" cy="8" rx="2.5" ry="6" fill="none" stroke="#7A4E8C"/><path d="M2 8h12" stroke="#7A4E8C"/></svg>
+      <span>Internet Explorer</span>
+    </button>
+
+    <button class="icon" data-go="#level3">
+      <svg viewBox="0 0 16 16" class="ico"><rect x="1" y="4" width="6" height="5" fill="#E5C4F5" stroke="#7A4E8C"/><rect x="9" y="4" width="6" height="5" fill="#E5C4F5" stroke="#7A4E8C"/><path d="M4 9v3h8V9" fill="none" stroke="#7A4E8C"/></svg>
+      <span>Network Neighborhood</span>
+    </button>
+
+    <button class="icon" data-go="#contact">
+      <svg viewBox="0 0 16 16" class="ico"><rect x="1" y="4" width="14" height="9" fill="#FFF1F8" stroke="#7A4E8C"/><path d="M1 4l7 5 7-5" fill="none" stroke="#C77DBE"/></svg>
+      <span>Send Message</span>
+    </button>
+
+    <button class="icon" data-go="#contact">
+      <svg viewBox="0 0 16 16" class="ico"><path d="M4 5h8l-1 9H5z" fill="#F7C8E4" stroke="#7A4E8C"/><rect x="3" y="3" width="10" height="2" fill="#D9A8E8" stroke="#7A4E8C"/><path d="M7 3V2h2v1" fill="none" stroke="#7A4E8C"/></svg>
+      <span>Recycle Bin</span>
+    </button>
+  </div>
+
+  <!-- little scattered windows, top right, like the reference -->
+  <div class="deco-windows" aria-hidden="true">
+    <div class="mini-win w1">
+      <div class="mini-bar"><span>i adore you</span><i>_ □ ✕</i></div>
+      <div class="mini-menu">File Edit Format View Help</div>
+      <div class="mini-body b1"></div>
+    </div>
+    <div class="mini-win w2">
+      <div class="mini-bar"><span>please please</span><i>_ □ ✕</i></div>
+      <div class="mini-menu">File Edit Format View Help</div>
+      <div class="mini-body b2"></div>
+    </div>
+    <div class="mini-win w3">
+      <div class="mini-bar"><span>read me</span><i>_ □ ✕</i></div>
+      <div class="mini-menu">File Edit Format View Help</div>
+      <div class="mini-body b3"></div>
+    </div>
+  </div>
+
+  <!-- name + girl, side by side in the middle -->
+  <div class="hello">
+    <div class="hello-text">
+      <h1 class="cosmic">TUBA<br />MUBASHAR</h1>
+      <p class="cosmic-sub">&#9670;&nbsp; here &nbsp;&#9670;</p>
+      <button id="meetBtn" class="win-btn big">click me</button>
+      <p class="tip">sound on &#9834;</p>
+    </div>
+
+    <div class="hello-girl">
+      <div id="speechBubble" class="speech"><span id="speechText"></span></div>
+      <img id="girlWalk" class="girl-walk" src="assets/girl-desktop.png"
+           alt="Pixel illustration of Tuba Mubashar" />
+    </div>
+  </div>
+
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     2 · DESIGN SERVICES
+     ══════════════════════════════════════════════════ -->
+<section id="services" class="page pastel">
+
+  <div class="pastel-wall" aria-hidden="true">
+    <span class="blobby o1"></span><span class="blobby o2"></span>
+    <span class="blobby o3"></span><span class="blobby o4"></span>
+    <span class="blobby o5"></span><span class="blobby o6"></span>
+    <span class="sparkles"></span>
+  </div>
+
+  <!-- Everything below is placed by percentage on a fixed-ratio stage.
+       That's what keeps the collage holding its shape — a grid kept
+       re-flowing and moving pieces around. -->
+  <div class="svc-frame">
+    <div class="stage2">
+
+      <!-- ── left ── -->
+      <div class="win pink s-search">
+        <div class="win-bar tiny-bar"><span></span><i class="btns"><b>_</b><b class="x">✕</b></i></div>
+        <div class="win-in searchy">SEARCH...</div>
+      </div>
+
+      <div class="win blue s-frame">
+        <div class="win-bar"><span></span><i class="btns"><b>_</b><b>□</b><b class="x">✕</b></i></div>
+        <div class="win-in">
+          <div class="inner-frame"><span class="tape" aria-hidden="true"></span></div>
+        </div>
+      </div>
+
+      <img class="s-girl" src="assets/girl-main.png"
+           alt="Pixel illustration of Tuba Mubashar" />
+
+      <span class="s-cut c1" aria-hidden="true"></span>
+      <span class="s-cut c2" aria-hidden="true"></span>
+      <span class="s-cut c3" aria-hidden="true"></span>
+
+      <div class="win pink s-player">
+        <div class="win-in mini-player">
+          <button class="pbtn">◀◀</button>
+          <button class="pbtn round">▶</button>
+          <button class="pbtn">▶▶</button>
+          <button class="pbtn">⊕</button>
+        </div>
+      </div>
+
+      <div class="s-env">
+        <span class="env" aria-hidden="true"></span>
+        <p>1 NEW MES...</p>
+      </div>
+
+      <!-- ── middle: service names, straight on the background ── -->
+      <div class="s-svc v1">
+        <h3>LOGOS /<br />MONOGRAMS</h3>
+        <p>Basic Concept</p>
+        <p>Standard Vector</p>
+        <p>Full Brand Pack</p>
+      </div>
+
+      <div class="s-svc v2">
+        <h3>SOCIAL<br />MEDIA POSTS</h3>
+        <p>Single Post</p>
+        <p>Carousel / Banner</p>
+      </div>
+
+      <div class="s-svc v3">
+        <h3>UI / WEB<br />LAYOUTS</h3>
+        <p>Single Page</p>
+        <p>Full Aesthetic UI</p>
+      </div>
+
+      <!-- ── right ── -->
+      <div class="win browser s-open">
+        <div class="win-bar"><span></span><i class="btns"><b>_</b><b>□</b><b class="x">✕</b></i></div>
+        <div class="url-row"><span>←</span><span>→</span><span>⟳</span><div class="url"><i class="mag">⌕</i></div><i class="ball"></i></div>
+        <div class="win-in center">
+          <h2 class="glitch">DESIGN SERVICES</h2>
+          <p class="open">OPEN &lt;3</p>
+        </div>
+      </div>
+
+      <span class="s-star" aria-hidden="true">✦</span>
+
+      <div class="win lilac s-rules">
+        <div class="win-bar"><span></span><i class="btns"><b>_</b><b>□</b><b class="x">✕</b></i></div>
+        <div class="win-in two-col">
+          <div>
+            <p class="face happy">☺</p>
+            <h4>I DO</h4>
+            <ul>
+              <li>Custom Logos</li>
+              <li>Typography</li>
+              <li>Aesthetic Posters</li>
+              <li>Brand Identity</li>
+              <li>Tech Setup</li>
+            </ul>
+          </div>
+          <div>
+            <p class="face sad">☹</p>
+            <h4>I DON'T</h4>
+            <ul>
+              <li>Rush Orders (jk)</li>
+              <li>Plagiarism</li>
+              <li>NSFW</li>
+              <li>Offensive Content</li>
+              <li>Low Resolution</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="win pink s-contact">
+        <div class="win-bar"><span></span><i class="btns"><b>_</b><b>□</b><b class="x">✕</b></i></div>
+        <div class="url-row"><span>←</span><span>→</span><span>⟳</span><div class="url"><i class="mag">⌕</i></div><i class="ball pinkball"></i></div>
+        <div class="win-in">
+          <h2 class="glitch small">CONTACT ME!</h2>
+          <p class="tosay">TO ASK MORE / ORDER</p>
+          <button class="win-btn" data-go="#contact">open message box</button>
+        </div>
+      </div>
+
+      <span class="s-cursor" aria-hidden="true"></span>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     3 · LEVEL 01 — GRAPHIC DESIGNER
+     ══════════════════════════════════════════════════ -->
+<section id="level1" class="page arcade">
+  <div class="starfield" aria-hidden="true">
+    <span class="gelblob gb1"></span>
+    <span class="gelblob gb2"></span>
+    <span class="gelblob gb3"></span>
+  </div>
+
+  <div class="marquee top"><div class="mq-track">
+    <span>About Me ★ About Me ★ About Me ★ About Me ★ About Me ★ About Me ★ About Me ★ About Me ★</span>
+    <span>About Me ★ About Me ★ About Me ★ About Me ★ About Me ★ About Me ★ About Me ★ About Me ★</span>
+  </div></div>
+
+  <div class="lvl-wrap">
+    <div class="lvl-head">
+      <h2 class="lvl-no">Level<br /><b>01</b></h2>
+      <p class="lvl-role">Meet the<br />Designer</p>
+      <p class="lvl-name">Tuba<br />Mubashar</p>
+    </div>
+
+    <div class="console-wrap">
+      <div class="console">
+        <div class="console-top">
+          <span class="cam"></span>
+          <div class="console-screen">
+            <img class="screen-girl" src="assets/girl-wave.png"
+                 alt="Pixel portrait of Tuba Mubashar waving" />
+            <span class="star s1">★</span><span class="star s2">★</span>
+            <span class="scan" aria-hidden="true"></span>
+          </div>
+        </div>
+        <div class="console-bottom">
+          <span class="dpad"></span>
+          <span class="keys">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i class="space"></i>
+          </span>
+          <span class="abxy"></span>
+        </div>
+      </div>
+    </div>
+
+    <svg class="wires" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+      <line x1="58" y1="26" x2="82" y2="20" />
+      <line x1="42" y1="62" x2="18" y2="72" />
+      <line x1="50" y1="66" x2="50" y2="74" />
+      <line x1="58" y1="62" x2="82" y2="72" />
+    </svg>
+
+    <div class="win game hello-win">
+      <div class="win-bar sm"><span></span><i class="btns"><b>_</b><b>□</b><b class="x">✕</b></i></div>
+      <div class="win-in">
+        <p class="badge">Hello !!</p>
+        <p><b>Player:</b> Tuba Mubashar</p>
+        <p><b>Role:</b> Graphic Designer &amp; Brand Stylist</p>
+        <p><b>Mission:</b> Crafting high-end visual identities &amp; aesthetic brand assets.</p>
+        <p><b>Status:</b> Open for Commissions &amp; Projects!</p>
+        <p class="lets">Let's start the game!</p>
+      </div>
+    </div>
+
+    <div class="win game weapons-win">
+      <div class="win-bar sm"><span></span><i class="btns"><b>_</b><b>□</b><b class="x">✕</b></i></div>
+      <div class="win-in">
+        <p class="badge">Weapons Mastery</p>
+        <div class="tools">
+          <span class="tool" style="--c:#FF9A00">Ai</span>
+          <span class="tool" style="--c:#31A8FF">Ps</span>
+          <span class="tool" style="--c:#F24E1E">Fg</span>
+          <span class="tool" style="--c:#00C4CC">Cv</span>
+          <span class="tool" style="--c:#FF3366">Id</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="win game log-win">
+      <div class="win-bar sm"><span></span><i class="btns"><b>_</b><b>□</b><b class="x">✕</b></i></div>
+      <div class="win-in">
+        <p class="badge">Training Log</p>
+        <p>Graphic Design &amp; Visuals</p>
+        <p>Brand Identity Specialist</p>
+        <p>Specialization: Logos, SEO Assets &amp; Aesthetics</p>
+      </div>
+    </div>
+
+    <div class="win game skills-win">
+      <div class="win-bar sm"><span></span><i class="btns"><b>_</b><b>□</b><b class="x">✕</b></i></div>
+      <div class="win-in">
+        <p class="badge">Skills Mastery</p>
+        <ul class="ticks">
+          <li>High-End Graphic Design</li>
+          <li>Brand Identity &amp; Logos</li>
+          <li>Typography &amp; Vector Art</li>
+          <li>Social Media &amp; Ad Assets</li>
+          <li>Search Engine Optimization (SEO)</li>
+          <li>Packaging &amp; Print Design</li>
+          <li>Poster &amp; Banner Layouts</li>
+          <li>Color Theory &amp; Styling</li>
+          <li>Creative Direction</li>
+          <li>High-Res Export &amp; Quality</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="marquee bottom"><div class="mq-track rev">
+    <span>Missions ★ Missions ★ Missions ★ Missions ★ Missions ★ Missions ★ Missions ★</span>
+    <span>Missions ★ Missions ★ Missions ★ Missions ★ Missions ★ Missions ★ Missions ★</span>
+  </div></div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     4 · LEVEL 2 — WEB DEVELOPER
+     ══════════════════════════════════════════════════ -->
+<section id="level2" class="page arcade">
+  <div class="starfield" aria-hidden="true">
+    <span class="gelblob gb1"></span>
+    <span class="gelblob gb2"></span>
+    <span class="gelblob gb3"></span>
+  </div>
+
+  <div class="marquee top"><div class="mq-track">
+    <span>About Me ★ About Me ★ About Me ★ About Me ★ About Me ★ About Me ★ About Me ★ About Me ★</span>
+    <span>About Me ★ About Me ★ About Me ★ About Me ★ About Me ★ About Me ★ About Me ★ About Me ★</span>
+  </div></div>
+
+  <div class="lvl-wrap">
+    <div class="lvl-head">
+      <h2 class="lvl-no">Level<br /><b>2</b></h2>
+      <p class="lvl-role">Web<br />Developer</p>
+      <p class="lvl-name">Tuba<br />Mubashar</p>
+    </div>
+
+    <div class="console-wrap">
+      <div class="console">
+        <div class="console-top">
+          <span class="cam"></span>
+          <div class="console-screen">
+            <img class="screen-girl" src="assets/girl-wave.png"
+                 alt="Pixel portrait of Tuba Mubashar waving" />
+            <span class="star s1">★</span><span class="star s2">★</span>
+            <span class="scan" aria-hidden="true"></span>
+          </div>
+        </div>
+        <div class="console-bottom">
+          <span class="dpad"></span>
+          <span class="keys">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i class="space"></i>
+          </span>
+          <span class="abxy"></span>
+        </div>
+      </div>
+      <span class="planet pl1" aria-hidden="true"></span>
+      <span class="planet pl2" aria-hidden="true"></span>
+    </div>
+
+    <svg class="wires" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+      <line x1="58" y1="26" x2="82" y2="20" />
+      <line x1="42" y1="62" x2="18" y2="72" />
+      <line x1="50" y1="66" x2="50" y2="74" />
+      <line x1="58" y1="62" x2="82" y2="72" />
+    </svg>
+
+    <div class="win game hello-win">
+      <div class="win-bar sm"><span></span><i class="btns"><b>_</b><b>□</b><b class="x">✕</b></i></div>
+      <div class="win-in">
+        <p class="badge">Hello !!</p>
+        <p><b>Player:</b> Tuba Mubashar</p>
+        <p><b>Role:</b> Web Developer &amp; Frontend Specialist</p>
+        <p><b>Mission:</b> Building responsive, scalable web applications and intuitive interfaces.</p>
+        <p><b>Status:</b> Ready for complex systems, integrations, and logic.</p>
+        <p class="lets">Let's start the game!</p>
+      </div>
+    </div>
+
+    <div class="win game weapons-win">
+      <div class="win-bar sm"><span></span><i class="btns"><b>_</b><b>□</b><b class="x">✕</b></i></div>
+      <div class="win-in">
+        <p class="badge">Tools Mastery</p>
+        <div class="tools">
+          <span class="tool" style="--c:#F7DF1E;--t:#3B3B00">JS</span>
+          <span class="tool" style="--c:#61DAFB;--t:#08344A">Re</span>
+          <span class="tool" style="--c:#68A063">No</span>
+          <span class="tool" style="--c:#8FB7D6;--t:#173A52">DB</span>
+          <span class="tool" style="--c:#2496ED">Dk</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="win game log-win">
+      <div class="win-bar sm"><span></span><i class="btns"><b>_</b><b>□</b><b class="x">✕</b></i></div>
+      <div class="win-in">
+        <p class="badge">Project Log</p>
+        <p class="hot">Full Stack Academy (MERN)</p>
+        <p>Advanced JavaScript &amp; APIs</p>
+        <p>Case Study: E-commerce Platform</p>
+        <p>2024 Certification</p>
+      </div>
+    </div>
+
+    <div class="win game skills-win">
+      <div class="win-bar sm"><span></span><i class="btns"><b>_</b><b>□</b><b class="x">✕</b></i></div>
+      <div class="win-in">
+        <p class="badge">Skills Mastery</p>
+        <ul class="ticks">
+          <li>Advanced HTML &amp; CSS</li>
+          <li>Responsive Design (Mobile First)</li>
+          <li>JavaScript (ES6+)</li>
+          <li>React &amp; State Management</li>
+          <li>Back-end (Node.js)</li>
+          <li>API Integration &amp; Development</li>
+          <li>Database Systems (SQL / NoSQL)</li>
+          <li>Git &amp; Version Control</li>
+          <li>Web Performance Optimization</li>
+          <li>Problem Solving &amp; Logic</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="marquee bottom"><div class="mq-track rev">
+    <span>Missions ★ Missions ★ Missions ★ Missions ★ Missions ★ Missions ★ Missions ★</span>
+    <span>Missions ★ Missions ★ Missions ★ Missions ★ Missions ★ Missions ★ Missions ★</span>
+  </div></div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     5 · LEVEL 03 — MARKETING & SALES
+     ══════════════════════════════════════════════════ -->
+<section id="level3" class="page arcade">
+  <div class="starfield" aria-hidden="true">
+    <span class="gelblob gb1"></span>
+    <span class="gelblob gb2"></span>
+    <span class="gelblob gb3"></span>
+  </div>
+
+  <div class="marquee top"><div class="mq-track">
+    <span>About Me ★ About Me ★ About Me ★ About Me ★ About Me ★ About Me ★ About Me ★ About Me ★</span>
+    <span>About Me ★ About Me ★ About Me ★ About Me ★ About Me ★ About Me ★ About Me ★ About Me ★</span>
+  </div></div>
+
+  <div class="lvl-wrap">
+    <div class="lvl-head">
+      <h2 class="lvl-no">Level<br /><b>03</b></h2>
+      <p class="lvl-role">Marketing &amp;<br />Sales Guru</p>
+      <p class="lvl-name">Tuba<br />Mubashar</p>
+    </div>
+
+    <div class="console-wrap">
+      <div class="console">
+        <div class="console-top">
+          <span class="cam"></span>
+          <div class="console-screen">
+            <img class="screen-girl" src="assets/girl-wave.png"
+                 alt="Pixel portrait of Tuba Mubashar waving" />
+            <span class="star s1">★</span><span class="star s2">★</span>
+            <span class="scan" aria-hidden="true"></span>
+          </div>
+        </div>
+        <div class="console-bottom">
+          <span class="dpad"></span>
+          <span class="keys">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            <i class="space"></i>
+          </span>
+          <span class="abxy"></span>
+        </div>
+      </div>
+    </div>
+
+    <svg class="wires" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+      <line x1="58" y1="26" x2="82" y2="20" />
+      <line x1="42" y1="62" x2="18" y2="72" />
+      <line x1="50" y1="66" x2="50" y2="74" />
+      <line x1="58" y1="62" x2="82" y2="72" />
+    </svg>
+
+    <div class="win game hello-win">
+      <div class="win-bar sm"><span></span><i class="btns"><b>_</b><b>□</b><b class="x">✕</b></i></div>
+      <div class="win-in">
+        <p class="badge">Hello !!</p>
+        <p><b>Player:</b> Tuba Mubashar</p>
+        <p><b>Role:</b> Digital Marketer, Content Strategist &amp; Copywriter</p>
+        <p><b>Mission:</b> Driving brand sales through high-converting copy, SEO &amp; automated workflows.</p>
+        <p><b>Status:</b> Open for Commissions &amp; Projects!</p>
+        <p class="lets">Let's start the game!</p>
+      </div>
+    </div>
+
+    <div class="win game weapons-win">
+      <div class="win-bar sm"><span></span><i class="btns"><b>_</b><b>□</b><b class="x">✕</b></i></div>
+      <div class="win-in">
+        <p class="badge">Weapons Mastery</p>
+        <ul class="ticks tight">
+          <li>Meta Business Suite / Ads Manager</li>
+          <li>HubSpot CRM</li>
+          <li>Google Analytics / SEO Tools</li>
+          <li>Copywriting &amp; Email Marketing Software</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="win game log-win">
+      <div class="win-bar sm"><span></span><i class="btns"><b>_</b><b>□</b><b class="x">✕</b></i></div>
+      <div class="win-in">
+        <p class="badge">Training Log</p>
+        <p>Content Strategy &amp; SEO</p>
+        <p>Certified In Sales Automation</p>
+        <p>Performance Marketing Specialist</p>
+      </div>
+    </div>
+
+    <div class="win game skills-win">
+      <div class="win-bar sm"><span></span><i class="btns"><b>_</b><b>□</b><b class="x">✕</b></i></div>
+      <div class="win-in">
+        <p class="badge">Skills Mastery</p>
+        <ul class="ticks">
+          <li>Copywriting &amp; Content Writing</li>
+          <li>SEO &amp; Content Optimization</li>
+          <li>Social Media Campaigning</li>
+          <li>CRM &amp; Lead Workflows (HubSpot)</li>
+          <li>Sales Funnel Optimization</li>
+          <li>Brand Growth Strategy</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="marquee bottom"><div class="mq-track rev">
+    <span>Missions ★ Missions ★ Missions ★ Missions ★ Missions ★ Missions ★ Missions ★</span>
+    <span>Missions ★ Missions ★ Missions ★ Missions ★ Missions ★ Missions ★ Missions ★</span>
+  </div></div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     6 · CONTACT — the park
+     ══════════════════════════════════════════════════ -->
+<section id="contact" class="page park">
+
+  <div class="sky" aria-hidden="true">
+    <span class="gelblob gb1"></span>
+    <span class="gelblob gb2"></span>
+    <span class="cloud pc1"></span><span class="cloud pc2"></span>
+    <span class="cloud pc3"></span><span class="cloud pc4"></span>
+    <span class="twinkle tw1"></span><span class="twinkle tw2"></span>
+    <span class="twinkle tw3"></span><span class="twinkle tw4"></span>
+    <span class="twinkle tw5"></span><span class="twinkle tw6"></span>
+    <span class="sun"></span>
+    <span class="bird b1"></span><span class="bird b2"></span><span class="bird b3"></span>
+    <span class="hill h1"></span><span class="hill h2"></span><span class="hill h3"></span>
+  </div>
+  <div class="petals" id="petals2" aria-hidden="true"></div>
+
+  <header class="park-head">
+    <div class="hp-bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <h2 class="cosmic park-title">SAY HI!</h2>
+    <p class="park-sub">Songless</p>
+  </header>
+
+  <div class="park-cols">
+
+    <!-- message window -->
+    <div class="col-with-girl">
+    <img class="side-girl left-girl" src="assets/girl-pink.png"
+         alt="Pixel illustration of a girl in a pink dress" />
+    <div class="win park-win">
+      <div class="win-bar"><span class="dots"><i></i><i></i><i></i></span><i class="btns"><b>_</b><b>□</b><b class="x">✕</b></i></div>
+      <div class="win-in">
+        <!--
+          FORM
+          Make a free form at formspree.io, then paste your endpoint
+          into action="" below. Until then the form tells you it's
+          not connected instead of silently doing nothing.
+        -->
+        <form id="msgForm" action="" method="POST" novalidate>
+          <label class="fld"><span>to:</span><input type="text" value="Tuba Mubashar" readonly /></label>
+          <label class="fld"><span>from:</span><input type="text" name="name" placeholder="your name" required /></label>
+          <label class="fld"><span>email:</span><input type="email" name="email" placeholder="you@email.com" required /></label>
+          <label class="fld col"><span>message:</span><textarea name="message" rows="4" placeholder="say something nice..." required></textarea></label>
+          <button type="submit" class="win-btn">▶ send</button>
+          <p class="note" id="msgNote" role="status"></p>
+        </form>
+      </div>
+    </div>
+    </div>
+
+    <!-- song window -->
+    <div class="col-with-girl">
+    <div class="stage">
+      <span class="beam bm1" aria-hidden="true"></span>
+      <span class="beam bm2" aria-hidden="true"></span>
+      <img class="stage-girl" src="assets/girl-music.png"
+           alt="Pixel illustration of Tuba Mubashar wearing headphones" />
+      <span class="guitar" aria-hidden="true"></span>
+      <span class="mic" aria-hidden="true"></span>
+      <span class="sparkle sp1" aria-hidden="true"></span>
+      <span class="sparkle sp2" aria-hidden="true"></span>
+      <span class="sparkle sp3" aria-hidden="true"></span>
+    </div>
+    <div class="win park-win">
+      <div class="win-bar"><span class="dots"><i></i><i></i><i></i></span><i class="btns"><b>_</b><b>□</b><b class="x">✕</b></i></div>
+      <div class="win-in">
+        <div class="song-head">
+          <span class="cover"></span>
+          <div>
+            <p class="song-t">song!</p>
+            <p class="song-s">on repeat lately</p>
+          </div>
+        </div>
+        <div class="pline"><i></i></div>
+        <div class="pctrl">
+          <button class="pbtn">◀◀</button>
+          <button class="pbtn" id="songToggle">▶</button>
+          <button class="pbtn">▶▶</button>
+        </div>
+
+        <!--
+          PLAYLIST
+          These link out to Spotify. To embed the real player instead,
+          open the song in Spotify, Share > Embed track, and paste the
+          iframe in place of the <a> tag.
+        -->
+        <ul class="playlist" id="playlist" hidden>
+          <li><a href="https://open.spotify.com/search/Taylor%20Swift%20Dress" target="_blank" rel="noopener"><i>1</i><span>Dress</span><b>Taylor Swift</b></a></li>
+          <li><a href="https://open.spotify.com/search/Taylor%20Swift%20Lover" target="_blank" rel="noopener"><i>2</i><span>Lover</span><b>Taylor Swift</b></a></li>
+          <li><a href="https://open.spotify.com/search/Taylor%20Swift%20Cruel%20Summer" target="_blank" rel="noopener"><i>3</i><span>Cruel Summer</span><b>Taylor Swift</b></a></li>
+          <li><a href="https://open.spotify.com/search/Taylor%20Swift%20August" target="_blank" rel="noopener"><i>4</i><span>august</span><b>Taylor Swift</b></a></li>
+        </ul>
+      </div>
+    </div>
+    </div>
+
+  </div>
+
+  <!-- park floor -->
+  <div class="park-floor" aria-hidden="true">
+    <span class="tree pt1"></span>
+    <span class="tree pt2"></span>
+    <span class="bench"></span>
+    <span class="cat"></span>
+    <img class="park-girl" src="assets/girl-main.png" alt="" />
+    <span class="hedge"></span>
+    <span class="bricks"></span>
+  </div>
+
+  <footer class="foot">
+    <a href="https://www.linkedin.com/in/tuba-mubashar" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="mailto:tubamubashar87@gmail.com">Email</a>
+    <p>&copy; <span id="year">2026</span> Tuba Mubashar &middot; All rights reserved.</p>
+  </footer>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════
+     TASKBAR — the thing that ties every page together
+     ══════════════════════════════════════════════════ -->
+<nav id="taskbar" aria-label="Site navigation">
+  <button id="startBtn" class="start">
+    <span class="flag" aria-hidden="true"></span>Start
+  </button>
+
+  <div class="task-btns">
+    <button data-go="#desktop" class="tb active">Home</button>
+    <button data-go="#services" class="tb">Services</button>
+    <button data-go="#level1" class="tb">Level 01</button>
+    <button data-go="#level2" class="tb">Level 2</button>
+    <button data-go="#level3" class="tb">Level 03</button>
+    <button data-go="#contact" class="tb">Contact</button>
+  </div>
+
+  <div class="tray"><span id="clock">--:--</span></div>
+</nav>
+
+<div id="startMenu" hidden>
+  <div class="sm-side"><span>About Me</span></div>
+  <ul>
+    <li><button data-go="#desktop"><i class="smi home"></i>Home</button></li>
+    <li><button data-go="#services"><i class="smi svc"></i>Design Services</button></li>
+    <li class="sep"></li>
+    <li><button data-go="#level1"><i class="smi l1"></i>Level 01 &mdash; Graphic Designer</button></li>
+    <li><button data-go="#level2"><i class="smi l2"></i>Level 2 &mdash; Web Developer</button></li>
+    <li><button data-go="#level3"><i class="smi l3"></i>Level 03 &mdash; Marketing &amp; Sales</button></li>
+    <li class="sep"></li>
+    <li><button data-go="#contact"><i class="smi mail"></i>Contact Me</button></li>
+    <li><a href="https://www.linkedin.com/in/tuba-mubashar" target="_blank" rel="noopener"><i class="smi link"></i>LinkedIn</a></li>
+  </ul>
+</div>
+
+<!-- the little parade, always circling the edge of the screen -->
+<div id="parade" aria-hidden="true">
+  <div class="party">
+    <img src="assets/cat-2.png" alt="" />
+    <img src="assets/cat-1.png" alt="" />
+    <img src="assets/cat-5.png" alt="" />
+    <img src="assets/cat-3.png" alt="" />
+  </div>
+</div>
+
+<!-- floating music player, top of the screen, every page -->
+<button id="mp3Btn" title="Open the music player">
+  <img src="assets/mp3.png" alt="Music player" />
+  <span class="mp3-note n1">♪</span>
+  <span class="mp3-note n2">♫</span>
+</button>
+
+<div id="mp3Panel" hidden>
+  <div class="win">
+    <div class="win-bar"><span>now playing</span><i class="btns"><b class="x" id="mp3Close">✕</b></i></div>
+    <div class="win-in">
+      <div class="np-head">
+        <span class="np-art"></span>
+        <div>
+          <p class="np-title" id="npTitle">Russian Roulette</p>
+          <p class="np-artist" id="npArtist">Red Velvet</p>
+        </div>
+      </div>
+
+      <div class="np-bar" id="npBar"><i id="npFill"></i></div>
+      <p class="np-time"><span id="npNow">0:00</span><span id="npEnd">0:00</span></p>
+
+      <div class="np-ctrl">
+        <button class="pbtn" id="npBack">◀◀</button>
+        <button class="pbtn round" id="npPlay">▶</button>
+        <button class="pbtn" id="npFwd">▶▶</button>
+      </div>
+
+      <!--
+        YOUR SONG
+        The player tries these in order, so whichever one works, plays:
+          1. assets/song.mp3      — put your file there, this is the reliable one
+          2. the Google Drive link — works only if Drive serves it directly,
+             which it often won't for bigger files
+      -->
+      <audio id="npAudio" preload="metadata">
+        <source src="assets/song.mp3" type="audio/mpeg" />
+        <source src="https://drive.google.com/uc?export=download&amp;id=1MB_yl08C0Z2IcoSc-mAn_-cyVOuYimYd" type="audio/mpeg" />
+      </audio>
+
+      <!--
+        NO FILE YET? This message shows instead.
+      -->
+      <div id="npFallback" hidden>
+        <p class="np-hint">
+          Save your mp3 in the <b>assets</b> folder as <b>song.mp3</b>
+          and it plays right here.
+        </p>
+      </div>
+
+      <p class="np-credit">Song &copy; Red Velvet / SM Entertainment.</p>
+    </div>
+  </div>
+</div>
+
+<button id="soundToggle" title="Toggle sound">♪</button>
+
+<script src="script.js"></script>
+</body>
+</html>
